@@ -15,4 +15,8 @@ async def on_ready():
 async def pryz(ctx: commands.Context):
     await ctx.send('Pryz is the best')
 
+@bot.command()
+async def name(ctx: commands.Context):
+    await ctx.send(f'{ctx.author.name} is the best')
+
 bot.run(os.getenv('DISCORD_TOKEN'))
