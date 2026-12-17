@@ -24,7 +24,7 @@ async def pryz(interaction: discord.Interaction):
 async def name(interaction: discord.Interaction):
     await interaction.response.send_message(interaction.user.name)
 
-
+# test
 
 
 
